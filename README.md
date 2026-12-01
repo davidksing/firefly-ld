@@ -1,6 +1,6 @@
 # firefly-ld
 
-Stellar limb-darkening coefficients as computed in the [FIREFLy](https://github.com/davidksing/FIREFLy) JWST reduction, as a stand-alone package. It does not need FIREFLy, and gives the same numbers.
+Stellar limb-darkening coefficients as computed in the [FIREFLy] JWST reduction and Sing et al. (2026). 
 
 ```python
 import firefly_ld as fld
