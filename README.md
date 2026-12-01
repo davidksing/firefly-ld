@@ -131,3 +131,7 @@ If you use this package, please cite:
 | `mps1`, `mps2` (MPS-ATLAS) | Kostogryz, N., Witzke, V., Shapiro, A., et al. 2022, A&A, 666, A60; Kostogryz, N., Shapiro, A., Witzke, V., et al. 2023, RNAAS, 7, 39 |
 | `stagger_pollux` | Chiavassa, A., Casagrande, L., Collet, R., Magic, Z., Bigot, L., Thévenin, F., & Asplund, M. 2018, [A&A, 611, A11](https://www.aanda.org/articles/aa/abs/2018/03/aa32147-17/aa32147-17.html) |
 | FIREFLy | Rustamkulov, Z., Sing, D. K., Liu, R., & Wang, A. 2022, ApJL, 928, L7 |
+
+## Use of AI
+
+Claude (Anthropic) was used to assist in developing the `firefly_ld` software; the authors reviewed and verified all results and take full responsibility for the content. The methods are those of Sing et al. (2026) and of the FIREFLy reduction code.
