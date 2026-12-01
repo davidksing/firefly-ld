@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firefly-ld"
+version = "0.1.0"
+description = "Stellar limb darkening as computed in the FIREFLy JWST reduction: interpolated 3D STAGGER (POLLUX) intensities, ExoTiC-LD grids, PHOENIX limb rescaling"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "D. K. Sing"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "astropy", "exotic-ld>=3.2"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+firefly-ld = "firefly_ld.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+firefly_ld = ["throughputs/*.npz"]
