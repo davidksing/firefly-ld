@@ -1,6 +1,6 @@
 # firefly-ld
 
-Stellar limb-darkening coefficients as computed in the [FIREFLy] JWST reduction and Sing et al. (2026). 
+Stellar limb-darkening coefficients as computed in the [FIREFLy] JWST reduction and [Sing et al. (2026)](https://iopscience.iop.org/article/10.3847/1538-3881/aea21e). 
 
 ```python
 import firefly_ld as fld
@@ -12,7 +12,7 @@ Three things are in it:
 
 1. **`stagger_pollux`, a 3D grid that is interpolated.** The STAGGER grid spectra of [Chiavassa et al. (2018, A&A 611, A11)](https://www.aanda.org/articles/aa/abs/2018/03/aa32147-17/aa32147-17.html), distributed by the [POLLUX database](https://pollux.oreme.org): [Fe/H] = −4 to +0.5, Teff ≈ 3900–7000 K, log g = 1.5–5, ten angles, 0.2–20 µm. The package downloads them, verifies them, and interpolates them to the star in Teff, log g and [Fe/H]. The `stagger` grid inside ExoTiC-LD is the same set of spectra without [Fe/H] = −0.5, +0.5 and −4, and nearly always falls back to the nearest model.
 2. **The grids of [ExoTiC-LD](https://github.com/Exo-TiC/ExoTiC-LD)** (Grant & Wakeford 2024): `stagger`, `phoenix`, `mps1`, `mps2`. ExoTiC-LD also does the throughput weighting and the band integral for every grid, including `stagger_pollux`.
-3. **The FIREFLy treatment of PHOENIX** (Sing et al. 2026, AJ 172, 248). PHOENIX models are spherical, so their intensity falls steeply to zero before mu = 0. The limb is cut where that fall is, mu is rescaled so that the cut is mu = 0, the profile is resampled on 16 even steps, and the quadratic law is fitted to mu ≥ `mu_min`.
+3. **The FIREFLy treatment of PHOENIX** ([Sing et al. 2026, AJ 172, 248](https://iopscience.iop.org/article/10.3847/1538-3881/aea21e)). PHOENIX models are spherical, so their intensity falls steeply to zero before mu = 0. The limb is cut where that fall is, mu is rescaled so that the cut is mu = 0, the profile is resampled on 16 even steps, and the quadratic law is fitted to mu ≥ `mu_min`.
 
 The procedure is described in Sing et al. (2026); see [Credit](#credit) for what to cite.
 
